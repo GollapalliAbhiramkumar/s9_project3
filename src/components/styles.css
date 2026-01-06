@@ -1,0 +1,12 @@
+*{
+    background-color: rgb(247, 119, 39);
+}
+
+.head{
+    display: flex;
+    gap: 20px;
+} 
+.navbar {
+  display: flex;
+  gap: 20px;   /* 👈 space between Main Home About */
+}
